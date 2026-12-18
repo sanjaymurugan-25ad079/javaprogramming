@@ -22,9 +22,10 @@ public class Darray{
             for (int i = 0; i < rows; i++) {
                 for (int j = 0; j < cols; j++) {
                     System.out.print("Element at section " + k + ", row " + i + ", column " + j + ": ");
-                    int element = sc.nextInt();
+                    int Element = sc.nextInt();
                 }
         }
+            }
 
         sc.close();
     }

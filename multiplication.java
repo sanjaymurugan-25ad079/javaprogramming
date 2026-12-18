@@ -14,6 +14,7 @@ public class multiplication {
 
         if (cols1 != rows2) {
             System.out.println("Incompatible matrix dimensions");
+            sc.close();
             return;
         }
 

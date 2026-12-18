@@ -5,6 +5,7 @@ public class string {
         String st1 = "Hello";
         String st2 = "World";
         String st3 = "java";
+        System.out.println(st3);
 
         
         String st4 = st1 + " " + st2;
