@@ -21,7 +21,7 @@ public class constructorone {
         department = "not assign";
     }
 
-    constructorone(String n, int a, department d){
+    constructorone(String n, int a, String d){
         name = n;
         age = a;
         department = d;
